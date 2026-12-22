@@ -604,3 +604,49 @@ a:focus-visible, .accordion-header:focus-visible { outline: 3px solid #a8d7ff; o
     .text-animation span::before { content: "Integraciones"; }
     .text-animation span::after { display: none; }
 }
+
+/* Tarjetas compactas de proyectos: no modifica experiencia ni formación. */
+#proyectos .professional-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.8rem;
+}
+#proyectos .section-intro { margin-bottom: 2rem; }
+#proyectos .professional-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 2rem;
+    border-radius: 1.5rem;
+}
+#proyectos .professional-card h3 {
+    font-size: 2.1rem;
+    margin: .7rem 0 .9rem;
+    line-height: 1.25;
+}
+#proyectos .professional-card p {
+    font-size: 1.55rem;
+    line-height: 1.5;
+}
+#proyectos .professional-card p + p { margin-top: .8rem; }
+#proyectos .professional-card .project-status { font-size: 1.3rem; }
+#proyectos .professional-card .project-detail { font-size: 1.4rem; color: #d8e5ef; }
+#proyectos .professional-card .project-tech {
+    font-size: 1.35rem;
+    color: #a8d7ff;
+    padding-top: 1rem;
+    margin-top: auto;
+}
+#proyectos .professional-card a {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    align-self: flex-start;
+}
+#proyectos .professional-card a span { color: inherit; }
+@media (max-width: 1200px) {
+    #proyectos .professional-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+    #proyectos .professional-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+    #proyectos .professional-card { padding: 1.8rem; }
+    #proyectos .professional-card p { font-size: 1.6rem; }
+}
