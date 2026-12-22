@@ -33,6 +33,7 @@ Las fuentes, los iconos, AOS y el reproductor Lottie se cargan desde CDN; la ani
 ## Revisión de 2026
 
 - Perfil actualizado en diciembre de 2026, con experiencia laboral finalizada y enlaces a los proyectos publicados.
+- Incorporación de Cuentas a pagar automatizadas, Mesa de entrada inteligente y Say2Save, con su alcance, tecnologías y resultados de pruebas cuando corresponde. Actualización de conocimientos e inglés profesional EF SET C1.
 - Laboratorio de aprendizaje retirado de la navegación profesional; se conserva como material independiente.
 - Documentación de ejecución y estructura.
 - Comprobación histórica en navegador a ancho de escritorio y móvil; la actualización de diciembre requiere verificar nuevamente la publicación.
