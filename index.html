@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Santiago Morandi, Ingeniero Industrial con experiencia en integración de sistemas, automatización, análisis de datos y mejora de procesos.">
+    <meta name="description" content="Santiago Morandi, Ingeniero Industrial con experiencia en integración de sistemas, automatización, IA aplicada, análisis de datos y mejora de procesos.">
     <title>Santiago Morandi | Integración de sistemas y automatización</title>
     <link rel="stylesheet" href="styles.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
@@ -39,7 +39,7 @@
         <div class="home-content">
             <h1>Hola, soy<span> Santiago</span></h1>
             <h3 class="text-animation" aria-label="Mi enfoque: integración de sistemas y automatización">Mi enfoque: <span aria-hidden="true"></span></h3>
-            <p>Ingeniero Industrial graduado en la UTN en abril de 2026, con experiencia como consultor tecnológico en ITmind. Combino análisis y mejora de procesos, desarrollo, configuración funcional de sistemas y automatización.</p>
+            <p>Ingeniero Industrial graduado en la UTN, con experiencia como consultor tecnológico en ITmind. Combino análisis y mejora de procesos, desarrollo, configuración funcional de sistemas e integración de tecnologías. Desarrollo proyectos de automatización e IA local para resolver problemas concretos de negocio.</p>
             <p class="professional-goal">Busco oportunidades en <strong>integración de sistemas, automatización, IA aplicada, análisis de datos y mejora de procesos</strong>. Disponibilidad inmediata y para relocalización.</p>
 
             <div class="social-icons">
@@ -84,10 +84,11 @@
                     <li><strong>SAP ABAP:</strong> desarrollo, adaptación y validación de programas, reportes, transacciones y módulos de función.</li>
                     <li><strong>OpenText Content Server:</strong> formularios, categorías, atributos, workflows, permisos y consultas SQL.</li>
                     <li><strong>OpenProject:</strong> configuración funcional de proyectos, incidentes y horas; roles, permisos, documentación y capacitación.</li>
+                    <li><strong>Integraciones con IA:</strong> pruebas de concepto con asistentes, APIs y MCP en entornos de prueba.</li>
                 </ul>
             </article>
             <article class="professional-card">
-                <p class="project-status">2026 · Cochería Rosato</p>
+                <p class="project-status">Marzo – Junio 2026 · Cochería Rosato</p>
                 <h3>Desarrollo de un sistema de gestión</h3>
                 <p>Dos aplicaciones conectadas con Google Sheets y Apps Script para administración, consultas y reportes. Formularios HTML/JavaScript, validaciones y reglas de negocio para miembros, tarifas, pagos y cobranzas.</p>
                 <p>Trabajo para un cliente real. El código y los datos originales se mantienen privados; existe una demo independiente con datos ficticios.</p>
@@ -97,8 +98,32 @@
 
     <section class="professional-section" id="proyectos">
         <h2 class="heading">Proyectos</h2>
-        <p class="section-intro">Desarrollos y pruebas de concepto, con su alcance y estado de publicación.</p>
+        <p class="section-intro">Soluciones para problemas reales de negocio, proyectos de formación y pruebas de concepto. Los resultados cuantitativos corresponden a pruebas documentadas, no a resultados de producción.</p>
         <div class="professional-grid">
+            <article class="professional-card">
+                <p class="project-status">Proyecto público · 2026 · v0.3.0</p>
+                <h3>Automatización de cuentas a pagar</h3>
+                <p>Automatiza la lectura de facturas de proveedores mediante el QR fiscal de ARCA, valida datos y duplicados, y coteja facturas, órdenes de compra y recepciones (Three-Way Matching). Genera reportes con las causas de retención, sin recurrir a IA.</p>
+                <p><strong>Resultados de prueba:</strong> 39/39 facturas aceptadas con campos correctos en un lote de 40 y 12/12 retenciones detectadas en 33 documentos. Datos sintéticos.</p>
+                <p><strong>Tecnologías:</strong> Python, Excel, Pytest y GitHub Actions.</p>
+                <a href="https://github.com/MorandiSantiago/cuentas-a-pagar-automatizadas" target="_blank" rel="noopener noreferrer">Ver proyecto y guía de uso</a>
+            </article>
+            <article class="professional-card">
+                <p class="project-status">Prototipo público · 2026 · v0.1.0</p>
+                <h3>Mesa de entrada inteligente</h3>
+                <p>Clasifica correos de proveedores, propone prioridades y detecta posibles duplicados y cambios bancarios sospechosos. Combina reglas de negocio e IA local con revisión humana en Excel.</p>
+                <p><strong>Resultados de prueba:</strong> 17 de 20 correos sin correcciones con IA, frente a 9 de 20 sin IA. Dos correos urgentes quedaron subpriorizados; no se conecta automáticamente a la casilla ni ejecuta pagos.</p>
+                <p><strong>Tecnologías:</strong> Python, Ollama, Qwen3 y Excel.</p>
+                <a href="https://github.com/MorandiSantiago/mesa-de-entrada-inteligente" target="_blank" rel="noopener noreferrer">Ver proyecto y demostración</a>
+            </article>
+            <article class="professional-card">
+                <p class="project-status">Aplicación pública · 2026 · v0.9.9</p>
+                <h3>Say2Save (S2S)</h3>
+                <p>Convierte reuniones y conversaciones en una memoria digital consultable: grabación, importación, transcripción local, identificación de hablantes, reconocimiento de voces y búsqueda de fragmentos.</p>
+                <p>Adaptación independiente de software abierto, con instalador para Windows e integración de solo lectura mediante MCP para consultar la biblioteca desde asistentes como Claude Desktop o Codex.</p>
+                <p><strong>Tecnologías:</strong> Python, FastAPI, Faster Whisper, Nemotron, TitaNet, SQLite y MCP.</p>
+                <a href="https://github.com/MorandiSantiago/Say2Save" target="_blank" rel="noopener noreferrer">Ver aplicación y documentación</a>
+            </article>
             <article class="professional-card">
                 <p class="project-status">Sistema desarrollado · 2026</p>
                 <h3>CRM y Sistema de Gestión</h3>
@@ -148,7 +173,7 @@
             <div class="scroll-line" aria-hidden="true"></div>
             <div class="timeline-item">
                 <div class="timeline-dot" aria-hidden="true"></div>
-                <div class="timeline-date">Marzo 2022 – Abril 2026</div>
+                <div class="timeline-date">2022 – 2026</div>
                 <div class="timeline-content">
                     <h3>Ingeniería Industrial · UTN</h3>
                     <p>Graduado en la Universidad Tecnológica Nacional, Argentina. Formación en procesos, gestión de operaciones, análisis de datos y mejora continua.</p>
@@ -186,6 +211,14 @@
                     <p>Formación en desarrollo web, programación y bases de datos.</p>
                 </div>
             </div>
+            <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-date">2026</div>
+                <div class="timeline-content">
+                    <h3>Inglés profesional · EF SET C1</h3>
+                    <p>Certificación de nivel C1 de inglés.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -198,7 +231,10 @@
             <li>HTML y SQL</li>
             <li>MCP / APIs REST / OAuth 2.0</li>
             <li>Python / Pandas / Power BI</li>
-            <li>FastAPI / Postman (formación práctica)</li>
+            <li>FastAPI / SQLite</li>
+            <li>Ollama / Qwen3 / Faster Whisper</li>
+            <li>Pytest / GitHub Actions</li>
+            <li>Postman (formación práctica)</li>
             <li>Excel / análisis de procesos e indicadores</li>
             <li>Google Workspace / Google Cloud</li>
             <li>OpenText ECM / OpenProject</li>
