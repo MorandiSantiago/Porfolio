@@ -99,71 +99,72 @@
 
     <section class="professional-section" id="proyectos">
         <h2 class="heading">Proyectos</h2>
-        <p class="section-intro">Soluciones para problemas reales de negocio, proyectos de formación y pruebas de concepto. Los resultados cuantitativos corresponden a pruebas documentadas, no a resultados de producción.</p>
+        <p class="section-intro">Automatización, integración de sistemas, IA aplicada y análisis de datos.</p>
         <div class="professional-grid">
             <article class="professional-card">
-                <p class="project-status">Proyecto público · 2026 · v0.3.0</p>
+                <p class="project-status">Proyecto público · 2026</p>
                 <h3>Automatización de cuentas a pagar</h3>
-                <p>Automatiza la lectura de facturas de proveedores mediante el QR fiscal de ARCA, valida datos y duplicados, y coteja facturas, órdenes de compra y recepciones (Three-Way Matching). Genera reportes con las causas de retención, sin recurrir a IA.</p>
-                <p><strong>Resultados de prueba:</strong> 39/39 facturas aceptadas con campos correctos en un lote de 40 y 12/12 retenciones detectadas en 33 documentos. Datos sintéticos.</p>
-                <p><strong>Tecnologías:</strong> Python, Excel, Pytest y GitHub Actions.</p>
-                <a href="https://github.com/MorandiSantiago/cuentas-a-pagar-automatizadas" target="_blank" rel="noopener noreferrer">Ver proyecto y guía de uso</a>
+                <p>Lectura de facturas por QR fiscal de ARCA, detección de duplicados y conciliación con órdenes de compra y recepciones.</p>
+                <p class="project-detail">Pruebas sintéticas: 39/39 facturas aceptadas correctas y 12/12 retenciones detectadas.</p>
+                <p class="project-tech">Python · Excel · Pytest · GitHub Actions</p>
+                <a href="https://github.com/MorandiSantiago/cuentas-a-pagar-automatizadas" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
             <article class="professional-card">
-                <p class="project-status">Prototipo público · 2026 · v0.1.0</p>
+                <p class="project-status">Prototipo público · 2026</p>
                 <h3>Mesa de entrada inteligente</h3>
-                <p>Clasifica correos de proveedores, propone prioridades y detecta posibles duplicados y cambios bancarios sospechosos. Combina reglas de negocio e IA local con revisión humana en Excel.</p>
-                <p><strong>Resultados de prueba:</strong> 17 de 20 correos sin correcciones con IA, frente a 9 de 20 sin IA. Dos correos urgentes quedaron subpriorizados; no se conecta automáticamente a la casilla ni ejecuta pagos.</p>
-                <p><strong>Tecnologías:</strong> Python, Ollama, Qwen3 y Excel.</p>
-                <a href="https://github.com/MorandiSantiago/mesa-de-entrada-inteligente" target="_blank" rel="noopener noreferrer">Ver proyecto y demostración</a>
+                <p>Clasificación de correos de proveedores, prioridades y alertas de fraude bancario con IA local y revisión humana.</p>
+                <p class="project-detail">Prueba: 17/20 correos sin corrección con IA (9/20 sin IA); 2 urgentes subpriorizados.</p>
+                <p class="project-tech">Python · Ollama · Qwen3 · Excel</p>
+                <a href="https://github.com/MorandiSantiago/mesa-de-entrada-inteligente" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
             <article class="professional-card">
-                <p class="project-status">Aplicación pública · 2026 · v0.9.9</p>
+                <p class="project-status">Aplicación pública · 2026</p>
                 <h3>Say2Save (S2S)</h3>
-                <p>Convierte reuniones y conversaciones en una memoria digital consultable: grabación, importación, transcripción local, identificación de hablantes, reconocimiento de voces y búsqueda de fragmentos.</p>
-                <p>Adaptación independiente de software abierto, con instalador para Windows e integración de solo lectura mediante MCP para consultar la biblioteca desde asistentes como Claude Desktop o Codex.</p>
-                <p><strong>Tecnologías:</strong> Python, FastAPI, Faster Whisper, Nemotron, TitaNet, SQLite y MCP.</p>
-                <a href="https://github.com/MorandiSantiago/Say2Save" target="_blank" rel="noopener noreferrer">Ver aplicación y documentación</a>
+                <p>Adaptación de software abierto para transcribir reuniones en local, identificar hablantes y recuperar información mediante búsqueda y MCP de solo lectura.</p>
+                <p class="project-tech">Python · FastAPI · Faster Whisper · SQLite · MCP</p>
+                <a href="https://github.com/MorandiSantiago/Say2Save" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
             <article class="professional-card">
-                <p class="project-status">Sistema desarrollado · 2026</p>
+                <p class="project-status">Cliente real · 2026</p>
                 <h3>CRM y Sistema de Gestión</h3>
-                <p>CRM V2 administra miembros, titulares, tarifas y pagos. Sistema de Gestión presenta consultas e historiales, cobradores y aumentos. Incluye reglas de edades, vigencias, coberturas y cuotas.</p>
-                <p>Código original privado de un cliente real. Demo independiente disponible con datos ficticios.</p>
-                <a href="https://github.com/MorandiSantiago/crm-sistema-gestion-google-workspace" target="_blank" rel="noopener noreferrer">Ver demo e instrucciones</a>
+                <p>Dos aplicaciones para gestionar socios, tarifas, pagos y cobranzas, con formularios, validaciones y reportes. Demo pública con datos ficticios.</p>
+                <p class="project-tech">Apps Script · Google Sheets · HTML · JavaScript</p>
+                <a href="https://github.com/MorandiSantiago/crm-sistema-gestion-google-workspace" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
             <article class="professional-card">
                 <p class="project-status">Prueba de concepto · 2026</p>
                 <h3>IA con SAP y OpenProject</h3>
-                <p>Conexión de OpenAI Codex con SAP mediante VSP/ADT y con una instancia local de OpenProject mediante MCP. Pruebas de lectura y operaciones controladas en SAP; consultas, incidentes, asignaciones y registro de horas en OpenProject.</p>
-                <p>Servidores de terceros configurados y probados en entornos de prueba. La documentación de SAP es pública; la de OpenProject se mantiene privada.</p>
-                <a href="https://github.com/MorandiSantiago/sap-codex-vsp-adt-poc" target="_blank" rel="noopener noreferrer">Ver prueba de concepto SAP</a>
+                <p>Integración de Codex con SAP y OpenProject mediante herramientas MCP existentes. Consultas y operaciones controladas en entornos de prueba.</p>
+                <p class="project-detail">Documentación de OpenProject privada.</p>
+                <p class="project-tech">SAP ABAP · VSP/ADT · MCP · REST</p>
+                <a href="https://github.com/MorandiSantiago/sap-codex-vsp-adt-poc" target="_blank" rel="noopener noreferrer">Ver PoC de SAP <span aria-hidden="true">↗</span></a>
             </article>
             <article class="professional-card">
-                <p class="project-status">Integración configurada · 2026</p>
+                <p class="project-status">Prueba de concepto · 2026</p>
                 <h3>Google Workspace con IA</h3>
-                <p>Configuración de APIs y OAuth 2.0 en Google Cloud para acceder a Sheets y Apps Script desde Codex mediante MCP, con accesos validados y sincronización de scripts mediante clasp.</p>
-                <p>Prueba de concepto documentada; credenciales y recursos privados fuera del portfolio.</p>
-                <a href="https://github.com/MorandiSantiago/google-workspace-codex-mcp-poc" target="_blank" rel="noopener noreferrer">Ver documentación técnica</a>
+                <p>Conexión de Codex con Sheets y Apps Script mediante MCP, APIs de Google y OAuth 2.0.</p>
+                <p class="project-tech">Google Cloud · OAuth 2.0 · MCP · clasp</p>
+                <a href="https://github.com/MorandiSantiago/google-workspace-codex-mcp-poc" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
-
             <article class="professional-card">
-                <p class="project-status">Proyecto demostrativo · 2025–2026</p>
+                <p class="project-status">Demo privada · 2025–2026</p>
                 <h3>Correos personalizados</h3>
-                <p>Automatización con Apps Script que combina Google Sheets, plantillas HTML, Drive y MailApp. Incluye simulación, validaciones, prevención de duplicados y pruebas locales. La revisión aún no se validó con envíos reales.</p>
-                <p>Repositorio privado temporalmente.</p>
+                <p>Automatización de correos con plantillas, validaciones, simulación y prevención de duplicados. Sin validación de envíos reales.</p>
+                <p class="project-tech">Apps Script · Sheets · HTML · MailApp</p>
             </article>
             <article class="professional-card">
-                <p class="project-status">Proyecto colaborativo de formación · 2025</p>
+                <p class="project-status">Proyecto colaborativo · 2025</p>
                 <h3>Análisis de datos de la NBA</h3>
-                <p>Trabajo con Python y Pandas, carga de datos a Firebase y visualización en Power BI. Un antecedente de mi formación en análisis de datos y automatización.</p>
-                <a href="https://github.com/MorandiSantiago/PI" target="_blank" rel="noopener noreferrer">Ver repositorio del equipo</a>
+                <p>Exploración de datos deportivos, carga a Firebase y visualización en Power BI durante mi formación en análisis de datos.</p>
+                <p class="project-tech">Python · Pandas · Firestore · Power BI</p>
+                <a href="https://github.com/MorandiSantiago/PI" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
             <article class="professional-card">
-                <p class="project-status">Demo académica · 2023, revisada en 2026</p>
+                <p class="project-status">Demo académica · 2023–2026</p>
                 <h3>Catálogo y administración de productos</h3>
-                <p>Aplicación PHP con MariaDB y Docker: registro, autenticación, roles, CRUD, carrito y pedidos simulados. Incluye pruebas HTTP de integración.</p>
-                <a href="https://github.com/MorandiSantiago/product-management-php-mariadb" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                <p>Aplicación con autenticación, roles, gestión de productos, carrito y pedidos simulados.</p>
+                <p class="project-tech">PHP · MariaDB · Docker</p>
+                <a href="https://github.com/MorandiSantiago/product-management-php-mariadb" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
             </article>
         </div>
     </section>
